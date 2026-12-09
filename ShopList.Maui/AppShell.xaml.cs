@@ -10,6 +10,7 @@ namespace ShopList.Maui
             //Registra las rutas de las páginas de ka aplicación
 
             Routing.RegisterRoute(nameof(EditShopListItemPage), typeof(EditShopListItemPage));
+            Routing.RegisterRoute(nameof(ItemDetailPage), typeof(ItemDetailPage));
         }
     }
 }
